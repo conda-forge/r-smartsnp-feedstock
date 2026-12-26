@@ -3,7 +3,7 @@
 
 package:
   name: r-smartsnp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1a514115c6800c9b2396e242a08a919f348d5ee9128ac0ff2e40c8a4f67bf52e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
